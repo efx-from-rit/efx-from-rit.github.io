@@ -1,19 +1,42 @@
+/* html elements */
 body {
     background-color: lightgray;
-}
-
-#page-title {
-    text-align: center;
+    font-family: Arial, sans-serif;
 }
 
 h2 {
     color: teal;
+    margin-top: 0px;
+    font-size: 24px;
 }
 
+p {
+    font-size: 16px;
+}
+
+/* identifiers */
+#page-title {
+    text-align: center;
+    font-size: 32px;
+}
+
+/* classes */
 .complete {
     color: green;
 }
 
 .locked {
     color: red;
+}
+
+.milestone { /* settings for milestone class */
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid gray;
+    border-radius: 10px; 
+}
+
+.status {
+    font-weight: bold;
 }
