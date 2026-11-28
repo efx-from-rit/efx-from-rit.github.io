@@ -37,6 +37,24 @@ p {
     border-radius: 10px; 
 }
 
+.milestones-container {
+    flex: 1;
+}
+
 .status {
     font-weight: bold;
+}
+
+.page-layout {
+    display: flex;
+    flex-direction: row;
+}
+
+.sidebar {
+    width: 150px;
+    flex-shrink: 0;
+    background-color: #555555;
+    color: white;
+    text-align: center;
+    padding: 20px;
 }
