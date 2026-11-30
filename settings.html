@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Start of Head -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Interface Customization</title>
+
+    <!-- External Icon Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Shared CSS Stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<!-- End of Head -->
+
+
+<!-- Start of Body -->
+<body>
+
+    <!-- Page Header -->
+    <header>App Interface Customization</header>
+
+    <!-- Start of Main Container -->
+    <div class="container">
+
+        <!-- Start of Settings Sidebar -->
+        <nav class="sidebar settings-sidebar">
+
+            <!-- Settings Menu Title -->
+            <h2>Settings</h2>
+
+            <!-- Settings Menu Buttons -->
+            <button>Notifications</button>
+            <button>User Info</button>
+            <button>Tab</button>
+            <button class="active">Customize</button>
+
+            <!-- Navigation Links -->
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i> Home
+            </a>
+
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+
+            <a href="weekly_journaling.html">
+                <i class="fa-solid fa-scroll"></i> Journal
+            </a>
+
+        </nav>
+        <!-- End of Settings Sidebar -->
+
+
+        <!-- Start of Customization Section -->
+        <main class="customize">
+
+            <!-- Customization Section Title -->
+            <h2 class="customize-title">
+                App Interface<br>Customization
+            </h2>
+
+            <!-- Start of Customization Options -->
+            <div class="options">
+
+                <!-- Dark Mode Option -->
+                <label class="option">
+                    <input type="checkbox" checked>
+                    Dark Mode
+                </label>
+
+                <!-- Time Customization Option -->
+                <label class="option">
+                    <input type="checkbox">
+                    Time Customization
+                </label>
+
+                <!-- Dashboard Customization Option -->
+                <label class="option">
+                    <input type="checkbox">
+                    Customize Dashboard
+                </label>
+
+                <!-- Font and Icon Scaling Option -->
+                <label class="option">
+                    <input type="checkbox" checked>
+                    Font/Icon Scaling
+                </label>
+
+            </div>
+            <!-- End of Customization Options -->
+
+
+            <!-- Start of Customization Panel -->
+            <div class="panel">
+
+                <!-- Icon and Font Scaling Buttons -->
+                <button>Icon Scaling</button>
+                <button class="active">Font Scaling</button>
+
+                <!-- Start of Bottom Panel -->
+                <div class="bottom-panel">
+
+                    <!-- Image Upload Area -->
+                    <label class="upload-box">
+                        <input type="file" accept="image/*">
+                        Upload or<br>Drag Image
+                    </label>
+
+                    <!-- Start of Font Options -->
+                    <div class="font-options">
+                        <button>Font Size</button>
+                        <button>Font Options</button>
+                    </div>
+                    <!-- End of Font Options -->
+
+                </div>
+                <!-- End of Bottom Panel -->
+
+            </div>
+            <!-- End of Customization Panel -->
+
+        </main>
+        <!-- End of Customization Section -->
+
+    </div>
+    <!-- End of Main Container -->
+
+</body>
+<!-- End of Body -->
+
+</html>
