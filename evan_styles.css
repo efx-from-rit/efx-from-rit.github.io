@@ -128,7 +128,7 @@ p {
     font-weight: bold;
 }
 
-.form-group input{
+.form-group input {
     padding: 10px;
     font-size: 16px;
     border: 1px solid gray;
@@ -143,10 +143,33 @@ p {
     gap: 10px;
 }
 
-.hotline-link{
+.hotline-link {
     color: #FF0000;
     font-weight: bold;
     text-decoration: none;
     text-align: right;
     font-size: 18px;
+}
+
+.hotline-container {
+    padding: 30px;
+}
+
+.hotline-resource {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+
+.hotline-resource a {
+    color: teal;
+    font-weight: bold;
+}
+
+.back-link {
+    color: teal;
+    text-align: right;
+    font-weight: bold;
 }
