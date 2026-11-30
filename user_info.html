@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> <!-- head section -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MindBloom | User Info</title>
+        <link rel="stylesheet" href="evan_styles.css">
+    </head> <!-- head section -->
+<body> <!-- body section -->
+    <header class="page-header">
+        <p class="username">Username</p>
+        <h1 id="page-title">User Info</h1>
+        <a class="hotline-link" href="hotline.html">Hotline</a>
+    </header>
+    <main> <!-- webpage content starts here -->
+        <div class="page-layout">
+            <nav class="sidebar">
+                <a href="customizable_push_notifs.html">Notifications</a> <!-- works -->
+                <a href="user_info.html">User Info</a> <!-- works -->
+                <a href="index.html">Home</a> <!-- works -->
+                <a href="settings.html">Settings</a> <!-- works -->
+                <a href="weekly_journaling.html">Journal</a> <!-- works -->
+            </nav>
+            <div class="userinfo-container">
+                <h2>All choices are OPTIONAL</h2>
+                <form class="userinfo-form">
+                    <div class="preference-group">
+                        <input type="checkbox" id="personalization" name="personalization">
+                        <label for="personalization">Use User Info to Personalize some Content?</label>
+                    </div>
+                    <div class="form-group"> <!-- form group divs -->
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" name="age" placeholder="Enter your age" min="1" max="100">
+                    </div>
+                    <div class="preference-group">
+                        <input type="checkbox" id="questionnaires" name="questionnaires">
+                        <label for="questionnaires">Use User Info in Questionnaires?</label>
+                    </div>
+                    <div class="preference-group">
+                        <input type="checkbox" id="historical-logs" name="historical-logs">
+                        <label for="historical-logs">Auto-include user info in Historical Logs?</label>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main> <!-- webpage content ends here -->
+</body> <!-- body section -->
+</html>
