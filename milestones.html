@@ -4,15 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MindBloom | Milestones</title>
-  <link rel="stylesheet" href="evan_styles.css">
+  <!-- Shared CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
 </head> <!-- head section -->
 <body>
   <header class="page-header">
     <p class="username">Username</p>
     <h1 id="page-title">Milestones</h1>
   </header>
-  <main> <!-- webpage content starts here -->
-    <div class="page-layout"> <!-- page layout div opening -->
+  <div class="container"> <!-- page layout div opening -->
+    <main>
       <div class="milestones-container"> <!-- milestones container div opening -->
         <div class="milestone"> <!-- mindseed achievement -->
           <h2>Mindseed</h2>
@@ -35,14 +36,16 @@
           <p class="status locked">Status: Not Yet Unlocked.</p>
         </div>
       </div> <!-- milestones container div closing -->
-      <nav class="sidebar"> <!-- sidebar -->
-        <img class="sidebar-logo" src="images/mindbloom-logo.png" alt="MindBloom Logo">
-        <a href="index.html">Home</a>
-        <a href="settings.html">Settings</a>
-        <a href="log_history.html">Journal</a>
-        <a href="focus.html">Focus</a> <!-- sidebar -->
-      </nav>
-    </div> <!-- page layout div closing -->
-  </main> <!-- webpage content ends here -->
+    </main>
+    <nav class="sidebar"> <!-- sidebar -->
+      <a class="logo" href="index.html">
+        <img src="images/mindbloom-logo.png" alt="MindBloom Logo">
+      </a>
+      <a href="index.html">🏠 Home</a>
+      <a href="settings.html">⚙️ Settings</a>
+      <a href="weekly_journaling.html">📜 Journal</a>
+      <a href="focus.html">🎯 Focus</a> <!-- sidebar -->
+    </nav>
+  </div> <!-- page layout div closing -->
 </body>
 </html>

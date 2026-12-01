@@ -7,9 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>App Interface Customization</title>
 
-    <!-- External Icon Library -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
     <!-- Shared CSS Stylesheet -->
     <link rel="stylesheet" href="./style.css">
 </head>
@@ -28,27 +25,26 @@
         <!-- Start of Settings Sidebar -->
         <nav class="sidebar settings-sidebar">
 
+            <!-- MindBloom Logo -->
+            <a class="logo" href="index.html">
+                <img src="images/mindbloom-logo.png" alt="MindBloom Logo">
+            </a>
+
             <!-- Settings Menu Title -->
             <h2>Settings</h2>
 
-            <!-- Settings Menu Buttons -->
-            <button>Notifications</button>
-            <button>User Info</button>
+            <!-- Settings Menu Links -->
+            <a href="customizable_push_notifs.html">🔔 Notifications</a>
+            <a href="user_info.html">👤 User Info</a>
             <button>Tab</button>
-            <button class="active">Customize</button>
+            <a class="active" href="settings.html">Customize</a>
 
             <!-- Navigation Links -->
-            <a href="index.html">
-                <i class="fa-solid fa-house"></i> Home
-            </a>
+            <a href="index.html">🏠 Home</a>
 
-            <a href="settings.html">
-                <i class="fa-solid fa-gear"></i> Settings
-            </a>
+            <a class="active" href="settings.html">⚙️ Settings</a>
 
-            <a href="weekly_journaling.html">
-                <i class="fa-solid fa-scroll"></i> Journal
-            </a>
+            <a href="weekly_journaling.html">📜 Journal</a>
 
         </nav>
         <!-- End of Settings Sidebar -->

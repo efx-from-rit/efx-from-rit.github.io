@@ -2,73 +2,47 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home</title>
-  <style>
-    * {
-      font-family: sans-serif;
-      margin: 0;
-      padding: 0;
-      user-select: none;
-      text-decoration: none;
-      color: black;
-    }
-
-    .main {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      row-gap: 100px;
-      column-gap: 50px;
-      min-height: 100vh;
-      align-content: center;
-    }
-
-    .grid-item {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-    }
-
-    .emoji {
-      font-size: 5rem;
-      margin-bottom: 30px;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home-page">
   <div class="main">
-    <div class="grid-item">
-      <p class="emoji">📜️</p>
-      <p>Journal</p>
-    </div>
-    <a href="/log_history">
+    <a href="weekly_journaling.html">
       <div class="grid-item">
-        <p class="emoji">🕒️</p>
+        <p class="emoji">📜</p>
+        <p>Journal</p>
+      </div>
+    </a>
+    <a href="log_history.html">
+      <div class="grid-item">
+        <p class="emoji">🕒</p>
         <p>Log History</p>
       </div>
     </a>
     <a href="user_info.html">
-    <div class="grid-item">
-      <p class="emoji">⚙️</p>
-      <p>Settings</p>
-    </div>
+      <div class="grid-item">
+        <p class="emoji">⚙️</p>
+        <p>Settings</p>
+      </div>
     </a>
     <a href="milestones.html">
-    <div class="grid-item">
-      <p class="emoji">📈️</p>
-      <p>Milestones</p>
-    </div>
+      <div class="grid-item">
+        <p class="emoji">📈</p>
+        <p>Milestones</p>
+      </div>
     </a>
-    <div class="grid-item">
-      <p class="emoji">🛠️</p>
-      <p>App UI Customization</p>
-    </div>
-   <a href="daily_questionnaire/index.html">
-    <div class="grid-item">
-      <p class="emoji">📋️</p>
-      <p>Daily Questionnaire</p>
-    </div>
+    <a href="settings.html">
+      <div class="grid-item">
+        <p class="emoji">🛠️</p>
+        <p>App UI Customization</p>
+      </div>
+    </a>
+    <a href="daily_questionnaire/index.html">
+      <div class="grid-item">
+        <p class="emoji">📋</p>
+        <p>Daily Questionnaire</p>
+      </div>
     </a>
   </div>
 </body>
