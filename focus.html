@@ -7,9 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Focus Mode</title>
 
-    <!-- External Icon Library -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
     <!-- Shared CSS Stylesheet -->
     <link rel="stylesheet" href="./style.css">
 </head>
@@ -29,7 +26,7 @@
         <main class="focus">
 
             <!-- Music Album Cover -->
-            <img class="album-cover" src="album.png" alt="Waltz No. 2 Album Cover">
+            <img class="album-cover" src="images/album.png" alt="Waltz No. 2 Album Cover">
 
             <!-- Start of Music Player -->
             <div class="music-player">
@@ -44,29 +41,19 @@
                 <div class="controls">
 
                     <!-- Favorite Button -->
-                    <button aria-label="Favorite">
-                        <i class="fa-regular fa-star"></i>
-                    </button>
+                    <button aria-label="Favorite">⭐</button>
 
                     <!-- Previous Track Button -->
-                    <button aria-label="Previous">
-                        <i class="fa-solid fa-backward"></i>
-                    </button>
+                    <button aria-label="Previous">⏮️</button>
 
                     <!-- Pause Button -->
-                    <button aria-label="Pause">
-                        <i class="fa-solid fa-pause"></i>
-                    </button>
+                    <button aria-label="Pause">⏸️</button>
 
                     <!-- Next Track Button -->
-                    <button aria-label="Next">
-                        <i class="fa-solid fa-forward"></i>
-                    </button>
+                    <button aria-label="Next">⏭️</button>
 
                     <!-- Repeat Button -->
-                    <button aria-label="Repeat">
-                        <i class="fa-solid fa-repeat"></i>
-                    </button>
+                    <button aria-label="Repeat">🔁</button>
 
                 </div>
                 <!-- End of Music Controls -->
@@ -75,9 +62,7 @@
             <!-- End of Music Player -->
 
             <!-- Additional Favorite Button -->
-            <button class="favorite" aria-label="Favorite">
-                <i class="fa-regular fa-star"></i>
-            </button>
+            <button class="favorite" aria-label="Favorite">⭐</button>
 
         </main>
         <!-- End of Focus Mode Section -->
@@ -87,27 +72,18 @@
         <nav class="sidebar gray-sidebar">
 
             <!-- MindBloom Logo -->
-            <div class="logo">
-                <i class="fa-solid fa-seedling"></i>
-                <br>MindBloom
-            </div>
+            <a class="logo" href="index.html">
+                <img src="images/mindbloom-logo.png" alt="MindBloom Logo">
+            </a>
 
             <!-- Navigation Links -->
-            <a href="index.html">
-                <i class="fa-solid fa-house"></i> Home
-            </a>
+            <a href="index.html">🏠 Home</a>
 
-            <a href="settings.html">
-                <i class="fa-solid fa-gear"></i> Settings
-            </a>
+            <a href="settings.html">⚙️ Settings</a>
 
-            <a href="weekly_journaling.html">
-                <i class="fa-solid fa-scroll"></i> Journal
-            </a>
+            <a href="weekly_journaling.html">📜 Journal</a>
 
-            <a href="focus.html">
-                <i class="fa-solid fa-toggle-on toggle"></i> Focus
-            </a>
+            <a class="active" href="focus.html">🎯 Focus</a>
 
         </nav>
         <!-- End of Navigation Sidebar -->

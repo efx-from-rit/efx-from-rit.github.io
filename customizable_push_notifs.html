@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<!-- DISCLAIMER: Most of the code was Giancarlo's settings page, in which I modified for the push notifications customization 
+<!-- DISCLAIMER: Most of the code was Giancarlo's settings page, in which I modified for the push notifications customization
  feature to keep consistency. All credits to Giancarlo for the original design. -->
 
 <!-- Start of Head -->
@@ -11,11 +11,8 @@
     <!-- Nathan Edit: Renamed title to Push Notifications Customization-->
     <title>Push Notifications Customization</title>
 
-    <!-- External Icon Library -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
     <!-- Shared CSS Stylesheet -->
-    <link rel="stylesheet" href="nathan_folder/giancarlo_style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <!-- End of Head -->
 
@@ -33,29 +30,28 @@
         <!-- Start of Settings Sidebar -->
         <nav class="sidebar settings-sidebar">
 
+            <!-- MindBloom Logo -->
+            <a class="logo" href="index.html">
+                <img src="images/mindbloom-logo.png" alt="MindBloom Logo">
+            </a>
+
             <!-- Settings Menu Title -->
             <h2>Settings</h2>
 
-            <!-- Settings Menu Buttons -->
+            <!-- Settings Menu Links -->
              <!-- Nathan Edit: Switched active state to Notifications -->
-            <button class="active">Notifications</button>
-            <button>User Info</button>
+            <a class="active" href="customizable_push_notifs.html">🔔 Notifications</a>
+            <a href="user_info.html">👤 User Info</a>
             <button>Tab</button>
-            <button>Customize</button>
+            <a href="settings.html">Customize</a>
 
             <!-- Navigation Links -->
              <!-- Nathan Edit: Updated home link to point to the main site -->
-            <a href="https://efx-from-rit.github.io/">
-                <i class="fa-solid fa-house"></i> Home
-            </a>
+            <a href="index.html">🏠 Home</a>
 
-            <a href="settings.html">
-                <i class="fa-solid fa-gear"></i> Settings
-            </a>
+            <a href="settings.html">⚙️ Settings</a>
 
-            <a href="weekly_journaling.html">
-                <i class="fa-solid fa-scroll"></i> Journal
-            </a>
+            <a href="weekly_journaling.html">📜 Journal</a>
 
         </nav>
         <!-- End of Settings Sidebar -->

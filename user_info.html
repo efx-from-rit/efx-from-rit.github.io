@@ -4,7 +4,8 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>MindBloom | User Info</title>
-        <link rel="stylesheet" href="evan_styles.css">
+        <!-- Shared CSS Stylesheet -->
+        <link rel="stylesheet" href="style.css">
     </head> <!-- head section -->
 <body> <!-- body section -->
     <header class="page-header">
@@ -12,15 +13,8 @@
         <h1 id="page-title">User Info</h1>
         <a class="hotline-link" href="hotline.html">Hotline</a>
     </header>
-    <main> <!-- webpage content starts here -->
-        <div class="page-layout">
-            <nav class="sidebar">
-                <a href="customizable_push_notifs.html">Notifications</a> <!-- works -->
-                <a href="user_info.html">User Info</a> <!-- works -->
-                <a href="index.html">Home</a> <!-- works -->
-                <a href="settings.html">Settings</a> <!-- works -->
-                <a href="weekly_journaling.html">Journal</a> <!-- works -->
-            </nav>
+    <div class="container">
+        <main> <!-- webpage content starts here -->
             <div class="userinfo-container">
                 <h2>All choices are OPTIONAL</h2>
                 <form class="userinfo-form">
@@ -46,7 +40,17 @@
                     </div>
                 </form>
             </div>
-        </div>
-    </main> <!-- webpage content ends here -->
+        </main> <!-- webpage content ends here -->
+        <nav class="sidebar">
+            <a class="logo" href="index.html">
+                <img src="images/mindbloom-logo.png" alt="MindBloom Logo">
+            </a>
+            <a href="customizable_push_notifs.html">🔔 Notifications</a> <!-- works -->
+            <a class="active" href="user_info.html">👤 User Info</a> <!-- works -->
+            <a href="index.html">🏠 Home</a> <!-- works -->
+            <a href="settings.html">⚙️ Settings</a> <!-- works -->
+            <a href="weekly_journaling.html">📜 Journal</a> <!-- works -->
+        </nav>
+    </div>
 </body> <!-- body section -->
 </html>
